@@ -5,4 +5,4 @@
 
 Basic Concept:
 
-https://i.postimg.cc/6pT3V8f0/License-Plate.png
+![](https://i.postimg.cc/6pT3V8f0/License-Plate.png)
