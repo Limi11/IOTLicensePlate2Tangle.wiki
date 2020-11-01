@@ -1,12 +1,12 @@
-# Welcome to the IOTLicensePlate2Tangle wiki!
+**# Welcome to the IOTLicensePlate2Tangle wiki!**
 
 ![](https://i.postimg.cc/QM4FGpNv/License-Plate.png)
 
-Concept:
+**Concept:**
 ![](https://i.ibb.co/T0J52dh/Concept.png)
 
-IOT License plate:
 
+**IOT License plate:**
 ![](https://i.postimg.cc/6pT3V8f0/License-Plate.png)
 
 
