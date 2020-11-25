@@ -1,5 +1,6 @@
-# Welcome to the IOTLicensePlate2Tangle wiki!
+# Welcome to the IOTLicensePlate2Tangle Wiki!
 
+## Description of the project:
 ![](https://i.postimg.cc/QM4FGpNv/License-Plate.png)
 
 **Concept:**
