@@ -15,6 +15,13 @@ Christoph Chang  ->  Programms the Hardware of LicensePlate<br>
 Johannes Maisch  ->  Programms the App for the MVP<br>
 Milan Liebsch    ->  Programms the Server between LicensePlate & Streams
 
+## Das Repo IOT2LicensePlate2Tangle besteht aus drei Subrepos
+
+LicensePlate2Tangle Server:<br>https://github.com/Limi11/LicensePlate2Tangle_Server
+
+LicensePlate2Tangle Android App:<br>
+
+LicensePlate2Tangle Parking Sign:<br>https://github.com/ChristophChang/LicensePlate2Tangle_Hardware
 
 
 
