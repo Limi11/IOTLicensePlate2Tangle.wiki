@@ -9,7 +9,13 @@ Nevertheless, there are plenty of private parking spaces that remain unused most
 ## Description of the MVP
 The project is still at the beginning. An MVP was designed for the IOT2Tangle competition. With this first version, a customer can see from the parking sign whether the parking space is bookable or reserved. If the parking space is free, he or she can scan a QR code with the help of a smartphone app and automatically gets the information how long the parking space is bookable. The customer can now choose a parking time, pay via IOTA and see that the parking sign shows his license plate. When the time is up, the license plate will signal again that the parking space is free. Customers who stay longer than allowed on the parking lot will be towed away, which is the case with any normal private parking lot.
 
-Translated with www.DeepL.com/Translator (free version)
+## Project Team
+The project team consists of three developers with current task division as follows:
+Christoph Chang  ->  Programms the Hardware of LicensePlate
+Johannes Maisch  ->  Programms the App for the MVP 
+Milan Liebsch    ->  Programms the Server between LicensePlate & Streams
+
+
 
 **Concept:**
 
