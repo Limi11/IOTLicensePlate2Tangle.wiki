@@ -34,12 +34,6 @@ https://hackathon.iot2tangle.io/
 
 
 
-**Concept:**
-![](https://postimg.cc/188qjhfw)
-
-
-**IOT License plate:**
-![](https://i.postimg.cc/6pT3V8f0/License-Plate.png)
 
 
 
