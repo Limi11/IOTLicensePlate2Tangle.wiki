@@ -23,9 +23,15 @@ LicensePlate2Tangle Android App:<br>
 
 LicensePlate2Tangle Parking Sign:<br>https://github.com/ChristophChang/LicensePlate2Tangle_Hardware
 
-### The project is participating in the IOT2Tangle Hackathon:
+The project is participating in the IOT2Tangle Hackathon:
 
 https://hackathon.iot2tangle.io/
+
+
+
+
+
+
 
 
 **Concept:**
