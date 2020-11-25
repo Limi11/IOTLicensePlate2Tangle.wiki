@@ -30,7 +30,7 @@ https://hackathon.iot2tangle.io/
 
 
 
-![](https://i.postimg.cc/FHZV1hvW/Big-Concept-2.png)
+
 
 
 
