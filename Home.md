@@ -19,7 +19,7 @@ Milan Liebsch    ->  Programms the Server between LicensePlate & Streams
 
 LicensePlate2Tangle Server:<br>https://github.com/Limi11/LicensePlate2Tangle_Server
 
-LicensePlate2Tangle Android App:<br>
+LicensePlate2Tangle Android App:<br>https://github.com/Jomai95/IOTA_App
 
 LicensePlate2Tangle Parking Sign:<br>https://github.com/ChristophChang/LicensePlate2Tangle_Hardware
 
