@@ -1,6 +1,6 @@
 # Welcome to the IOTLicensePlate2Tangle Wiki!
 
-https://i.postimg.cc/QM4FGpNv/License-Plate.png
+![](https://i.postimg.cc/QM4FGpNv/License-Plate.png )
 
 ## Description of the project:
 In the project IOTLicensePlate2Tangle we develop an intelligent parking sign. There are already other projects that deal with the topic of parking. The special thing about this project is that the parking sign is mainly intended to solve the problem of the many unused private parking spaces. Especially in big cities there is a lack of parking space and the costs for parking are horrendously expensive.
