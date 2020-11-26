@@ -32,7 +32,9 @@ Go into the folder and open the "init.txt" file:
 -	Set the PORT you want to use <br> 
 -	Set a SEED for your Server <br>
 -	Choose if you want to autostart Keepy & streams-HTTP-Gateway <br>
--	Set your Device IDs & Location (you must use the LORA device SN number!) <br>Note: You can add as many ParkingMeters as you want. The Device IDs must also be set in the HTTP Gateway (they must be the same!). If you want to set Auto_Run_Gateway True, then you have to put the Keepy and the streams-HTTP gateway folders in the LicensePlate2Tangle_Server project folder   <br>
+-	Set your Device IDs & Location (you must use the LORA device SN number!) <br>
+
+Note: You can add as many ParkingMeters as you want. The Device IDs must also be set in the HTTP Gateway (they must be the same!). If you want to set Auto_Run_Gateway True, then you have to put the Keepy and the streams-HTTP gateway folders in the LicensePlate2Tangle_Server project folder   <br>
 
 If you have the script on running on a server you need to open the port you have choosed. If you want to try the Gateway on your computer you need to open the port on your rooter and use portforwarding. <br> 
 
