@@ -8,5 +8,35 @@ You will find detailed installation instructions here:<br>
 [Link to Keepy](https://github.com/iot2tangle/Keepy)
 <br><br>
 Next step is to create a virtual python environment with python 3.6. You will find a detailed instruction here:<br>
-[Setup virtual python virtual environment](https://docs.python.org/3/tutorial/venv.html) <br>
-Now you have to clone the ...
+[Setup virtual python virtual environment](https://docs.python.org/3/tutorial/venv.html) <br><br>
+Now you have to clone the our Server Repository:<br>
+
+Start your virtual environment:
+
+Download the LicensePlate2Tangle_Server Repository:<br>
+https://github.com/Limi11/LicensePlate2Tangle_Server <br>
+Open the init.txt file: <br>
+
+{"HOST":"0.0.0.0",
+ "PORT":"65432",
+"SEED":"JBN9ZRCOH9YRRGSWIQNZWAIFEZUBDUGTFPVRKXWPAUCEQQFS9NHPQLXCKZKRHVCCUZNF9CZZWKXRZVCWQ",
+ "Auto_Run_Gateway": "False",
+ "ParkingMeters":[
+     {"ID":"E24F43FFFE44C3FC","Location":"48.9667,9.1333"},
+     {"ID":"PM2","Location":"48.9385144,8.955217"}
+  ]
+}
+
+-	Set your HOST address <br>
+-	Set the PORT you want to use <br> 
+-	Set a SEED for your Server <br>
+-	Choose if you want to autostart Keepy & streams-HTTP-Gateway <br>
+-	Set your Device IDs & Location (you must use the LORA device SN number!) <br>
+Note: You can add as many ParkingMeters as you want. The Device IDs must also be set in the HTTP Gateway (they must be the same!). If you want to set Auto_Run_Gateway True, then you have to put the Keepy and the streams-HTTP gateway folders in the LicensePlate2Tangle_Server project folder   <br>
+
+If you have the script on running on a server you need to open the port you have choosed. If you want to try the Gateway on your computer you need to open the port on your rooter and use portforwarding. <br> 
+
+To start the program run:
+python3 ./gateway.py
+
+
