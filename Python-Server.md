@@ -18,8 +18,7 @@ Go into your virtual env folder into the /bin folder and enter "source activate"
 Download the LicensePlate2Tangle_Server Repository:<br>
 https://github.com/Limi11/LicensePlate2Tangle_Server <br>
 
-Open the init.txt file: <br>
-
+Open the init.txt file:
 {"HOST":"0.0.0.0",
  "PORT":"65432",
 "SEED":"JBN9ZRCOH9YRRGSWIQNZWAIFEZUBDUGTFPVRKXWPAUCEQQFS9NHPQLXCKZKRHVCCUZNF9CZZWKXRZVCWQ",
