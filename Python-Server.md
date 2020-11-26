@@ -1,5 +1,6 @@
 ## Installation<br>
 
+### Operating system:<br>
 To run the Python server you need an Ubuntu operating system (we recommend Ubuntu 18.04).<br>
 <br>
 To follow this instruction you need to use the command line terminal.<br>
