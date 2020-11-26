@@ -23,7 +23,7 @@ Now you can leave the folder. In the terminal you will see that the environment 
 
 
 Go into the desired path were you want to put the server program in and download the LicensePlate2Tangle_Server Repository:<br>
-https://github.com/Limi11/LicensePlate2Tangle_Server <br>
+https://github.com/Limi11/LicensePlate2Tangle_Server <br><br>
 Go into the folder and open the "init.txt" file: <br>
 {"HOST":"0.0.0.0",
  "PORT":"65432",
