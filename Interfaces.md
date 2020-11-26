@@ -42,4 +42,5 @@ Note: we calculate te from the amount of the transfer!<br><br>
 {<br>
 {'iot2tangle': [{'sensor': 'Temperature', 'data': [{'temp': '21.7'}]}, {'sensor': 'Humidity', 'data': [{'hum': '56.29'}]}, {'sensor': 'Pressure', 'data': [{'pres': '981.46'}]}, {'sensor': 'Status', 'data': [{'stat': '0x00'}]}, {'sensor': 'Bookings', 'data': [{'book': '[]'}]}, {'sensor': 'Address', 'data': [{'addr': 'OIJQLOQOSNQARUPBXRFZNUBMKQWCFDFIJEUATPUFRS9DTHFAMGFQNP9URLT9MRCP9XYVVMPIVNPULABHC'}]}], 'device': 'E24F43FFFE44C3FC', 'timestamp': '1606281388'}
 }<br><br>
-Note: We have forgotten to send our location information, this will be added soon!
+Note: We have forgotten to send our location information, this will be added soon!<br>
+In the status field there is the information if there is a car detected by our sensor, but there can also be information about battery power or system failures, ... .
