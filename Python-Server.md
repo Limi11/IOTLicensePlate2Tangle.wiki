@@ -18,7 +18,9 @@ Now you have to clone the our Server repository:<br>
 Start your virtual environment:<br>
 Go into your virtual env folder: <br>
 "cd <your_virtual_env_name>/bin" and enter:<br>
-"source activate"<br><br>
+"source activate"<br>
+Now you can leave the folder. In the terminal you will see that the environment is activatet.<br><br>
+
 
 Download the LicensePlate2Tangle_Server Repository:<br>
 https://github.com/Limi11/LicensePlate2Tangle_Server <br>
