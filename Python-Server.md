@@ -9,6 +9,14 @@ You will find detailed installation instructions here:<br>
 [Link to Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway) <br>
 [Link to Keepy](https://github.com/iot2tangle/Keepy)
 <br><br>
+It is possible that you have to install pip at first:<br>
+"sudo apt update"<br>
+"sudo apt install pip!<br>
+More information about pip here:<br>
+[Install pip](https://realpython.com/what-is-pip/)
+
+
+
 Next step is to create a virtual python environment with python 3.6.<br>
 "pip install virualenv"<br>
 "python3 –m venv <your_virtual_env_name>"<br>
