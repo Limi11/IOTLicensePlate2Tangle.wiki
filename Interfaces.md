@@ -1,5 +1,5 @@
 ### 1. Data from license plate to server (LORA -> TTN -> HTTP)<br>
-{
+{<br>  
    "s": 0xFF,		// status<br>                      
     "t": 23.5,		// temperatur<br>
     "h": 70,		// humidity<br>
