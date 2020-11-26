@@ -1,28 +1,32 @@
 ## Installation<br>
 
-### Operating system:<br>
+### 1. Operating system:<br>
 To run the Python server you need an Ubuntu operating system (we recommend Ubuntu 18.04).<br>
 <br>
 To follow this instruction you need to use the command line terminal.<br>
 
+### 2. Install Streams Gateway:<br>
 First you have to install the HTTP streams Gateway and the Keepy software from the IOT2Tangle repository. <br>
 You will find detailed installation instructions here:<br>
 [Link to Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway) <br>
 [Link to Keepy](https://github.com/iot2tangle/Keepy)
 <br><br>
+
+### 3. Install Pip:<br>
 It is possible that you have to install pip at first:<br>
 "sudo apt update"<br>
 "sudo apt install pip"<br>
 More information about pip here:<br>
 [Install pip](https://realpython.com/what-is-pip/)
 
-
-
+### 4. Install virtual environment:<br>
 Next step is to create a virtual python environment with python 3.6.<br>
 "pip install virualenv"<br>
 "python3 –m venv <your_virtual_env_name>"<br>
 You will find further informations about a virtual environment here:<br>
 [Setup virtual python virtual environment](https://docs.python.org/3/tutorial/venv.html) <br><br>
+
+### 5. Download project:<br>
 Now you have to clone the our Server repository:<br>
 [Link to LicensePlate2Tangle_Server repository](https://github.com/Limi11/LicensePlate2Tangle_Server)
 
