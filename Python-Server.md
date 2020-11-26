@@ -9,8 +9,8 @@ You will find detailed installation instructions here:<br>
 <br><br>
 Next step is to create a virtual python environment with python 3.6. You will find a detailed instruction here:<br>
 [Setup virtual python virtual environment](https://docs.python.org/3/tutorial/venv.html) <br><br>
-Now you have to clone the our Server Repository:<br>
-[Link to repository](https://github.com/Limi11/LicensePlate2Tangle_Server)
+Now you have to clone the our Server repository:<br>
+[Link to LicensePlate2Tangle_Server repository](https://github.com/Limi11/LicensePlate2Tangle_Server)
 
 Start your virtual environment:
 
