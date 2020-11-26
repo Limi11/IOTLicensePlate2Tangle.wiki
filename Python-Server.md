@@ -41,6 +41,7 @@ Now you can leave the folder. In the terminal you will see that the environment 
 You need to install the python iota module:<br>
 "pip install pyota" <br>
 
+### 8. Download and init project:<br>
 Go into the desired path were you want to put the server program in and download the LicensePlate2Tangle_Server Repository:<br>
 https://github.com/Limi11/LicensePlate2Tangle_Server <br><br>
 Go into the folder and open the "init.txt" file: <br>
@@ -53,7 +54,6 @@ Go into the folder and open the "init.txt" file: <br>
      {"ID":"PM2","Location":"48.9385144,8.955217"}
   ]
 }
-
 -	Set your HOST address <br>
 -	Set the PORT you want to use <br> 
 -	Set a SEED for your Server <br>
@@ -64,6 +64,7 @@ Note: You can add as many ParkingMeters as you want. The Device IDs must also be
 
 If you have the script on running on a server you need to open the port you have choosed. If you want to try the Gateway on your computer you need to open the port on your rooter and use portforwarding. <br> 
 
+### 9. Start program:<br>
 To start the program run:
 python3 ./gateway.py
 
