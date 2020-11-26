@@ -1,4 +1,4 @@
-### 1. Data from license plate to server (LORA -> TTN -> HTTP)<br>
+### 1. Data from license plate to server (LORA -> TTN -> HTTP)
 { 
    <br> "s": 0xFF,		// status                     
     "t": 23.5,		// temperatur<br>
