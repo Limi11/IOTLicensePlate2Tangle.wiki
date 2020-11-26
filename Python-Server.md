@@ -74,8 +74,8 @@ If you have the script on running on a server you need to open the port you have
 To start the program run:
 python3 ./gateway.py<br>
 
-![](https://i.postimg.cc/9fSPKHqL/1.png)
 
+![](https://i.postimg.cc/9fSPKHqL/1.png)
 
 
 
