@@ -9,39 +9,36 @@ Data is encrypted!<br>
 encrypt payload_raw with base code 64<br>
 https://cryptii.com/pipes/base64-to-hex<br><br>
 
-### Data from server to license plate when a booking is detected (HTTP -> TTN -> LORA):<br>
+### 2. Data from server to license plate when a booking is detected (HTTP -> TTN -> LORA):<br>
 {<br>
   "l": "LB:AB1234",<br>
   “t”: 1234566		// time in unix timestamp<br>
 }<br><br>
 
 
-Daten für QR code (Kamera Smartphone App)  
-
-LicensePlate2Tangle,uid=E24F43FFFE44C3FC
-
-
-Daten für message IOTA message (Smartphone App -> IOTA Tangle -> Gateway):
-{
-“uid”:”E24F43FFFE44C3FC”
-"lic": "LB-AB-1234",
-“ts”: 1235489,   	// time in unix timestamp  
-}
-
-Anmerkung: te berechnen wir uns aus dem Betrag der Überweisung!
-
-Daten für Request IOTA Adresse und Kalenderdaten (Smartphone App -> Gateway):
-
-“uid”:E24F43FFFE44C3FC
+### 3. Data for QR code (Kamera Smartphone App)  <br>
+LicensePlate2Tangle, uid=E24F43FFFE44C3FC<br><br>
 
 
+### 4. Data for IOTA payment message (Smartphone App -> IOTA Tangle -> Gateway):<br>
+{<br>
+“uid”:”E24F43FFFE44C3FC”<br>
+"lic": "LB-AB-1234",<br>
+“ts”: 1235489,   	// time in unix timestamp  <br>
+}<br>
+Note: we calculate te from the amount of the transfer!<br><br>
 
-Daten für Response IOTA Adresse und Kalender Daten: (Gateway -> Smartphone App)
-{
-“Adr”: “CVBCQHX9MUZZBZAZGOO9GYHWYBEZRMTWNXKBQHNSFETKUPHKHRGUYWLTSGXYAQEVLNI9XTQPTZAGOIUZH”,
-“Tim”: unix
-}
-Daten für Streams: (Gateway -> IOTA Streams)
-{
+### 5. Data from App to Server to get back IOTA address (Smartphone App -> Gateway):<br>
+“uid”:E24F43FFFE44C3FC<br><br>
 
-}
+
+### 6. Response data from Server to App: (Gateway -> Smartphone App)<br>
+{<br>
+“Adr”: “CVBCQHX9MUZZBZAZGOO9GYHWYBEZRMTWNXKBQHNSFETKUPHKHRGUYWLTSGXYAQEVLNI9XTQPTZAGOIUZH”,<br>
+“Tim”: unix<br>
+}br><br>
+
+### 7. Data for Streams: (Gateway -> IOTA Streams)<br>
+{<br>
+<br>
+}<br>
