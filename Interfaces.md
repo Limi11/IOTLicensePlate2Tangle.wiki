@@ -1,22 +1,19 @@
-### 1. Data from license plate to server (LORA -> TTN -> HTTP)
-{
-   "s": 0xFF,		// status                          
-    "t": 23.5,		// temperatur
-    "h": 70,		// humidity
-    "p": 1000		// pressure
-}
-Daten sind verschlüsselt!
-payload_raw mit base code 64 decodieren
-https://cryptii.com/pipes/base64-to-hex
+### 1. Data from license plate to server (LORA -> TTN -> HTTP)<br>
+{<br>
+   "s": 0xFF,		// status<br>                      
+    "t": 23.5,		// temperatur<br>
+    "h": 70,		// humidity<br>
+    "p": 1000		// pressure<br>
+}<br>
+Data is encrypted!<br>
+encrypt payload_raw with base code 64<br>
+https://cryptii.com/pipes/base64-to-hex<br><br>
 
-Anmerlung: welcher status beschreibet belegt und welcher besetzt? 1 & 0 ?
-
-
-Daten von Server wenn gebucht (HTTP -> TTN -> LORA):
-{
-  "l": "LB:AB1234",
-  “t”: 1234566		// time in unix timestamp
-}
+### Data from server to license plate when a booking is detected (HTTP -> TTN -> LORA):<br>
+{<br>
+  "l": "LB:AB1234",<br>
+  “t”: 1234566		// time in unix timestamp<br>
+}<br><br>
 
 
 Daten für QR code (Kamera Smartphone App)  
