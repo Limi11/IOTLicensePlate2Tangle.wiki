@@ -72,6 +72,10 @@ If you have the script on running on a server you need to open the port you have
 
 ### 10. Start program:<br>
 To start the program run:
-python3 ./gateway.py
+python3 ./gateway.py<br>
+
+
+
+
 
 
