@@ -12,10 +12,12 @@ Next step is to create a virtual python environment with python 3.6. You will fi
 Now you have to clone the our Server repository:<br>
 [Link to LicensePlate2Tangle_Server repository](https://github.com/Limi11/LicensePlate2Tangle_Server)
 
-Start your virtual environment:
+Start your virtual environment:<br>
+Go into your virtual env folder into the /bin folder and enter "source activate"<br><br>
 
 Download the LicensePlate2Tangle_Server Repository:<br>
 https://github.com/Limi11/LicensePlate2Tangle_Server <br>
+
 Open the init.txt file: <br>
 
 {"HOST":"0.0.0.0",
