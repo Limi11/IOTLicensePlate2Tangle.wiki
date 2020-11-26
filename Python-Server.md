@@ -28,6 +28,7 @@ You will find further informations about a virtual environment here:<br>
 
 
 ### 5. Download project:<br>
+"git clone https://github.com/Limi11/LicensePlate2Tangle_Server"<br>
 Now you have to clone the our Server repository:<br>
 [Link to LicensePlate2Tangle_Server repository](https://github.com/Limi11/LicensePlate2Tangle_Server)
 
