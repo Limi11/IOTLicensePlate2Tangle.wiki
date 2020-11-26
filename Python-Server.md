@@ -22,7 +22,7 @@ Go into your virtual env folder: <br>
 Now you can leave the folder. In the terminal you will see that the environment is activatet.<br><br>
 
 
-Go into the path were you want to insatll the server program and download the LicensePlate2Tangle_Server Repository:<br>
+Go into the desired path were you want to put the server program in and download the LicensePlate2Tangle_Server Repository:<br>
 https://github.com/Limi11/LicensePlate2Tangle_Server <br>
 Go into the folder and open the "init.txt" file:
 {"HOST":"0.0.0.0",
