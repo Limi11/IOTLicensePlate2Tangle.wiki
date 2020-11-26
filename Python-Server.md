@@ -9,7 +9,7 @@ You will find detailed installation instructions here:<br>
 <br><br>
 Next step is to create a virtual python environment with python 3.6.<br>
 "pip install virualenv"<br>
-"python3 –m venv myNewEnv" <br>
+"python3 –m venv <your_virtual_env_name>"<br>
 You will find a detailed instruction here:<br>
 [Setup virtual python virtual environment](https://docs.python.org/3/tutorial/venv.html) <br><br>
 Now you have to clone the our Server repository:<br>
