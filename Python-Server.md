@@ -44,6 +44,7 @@ You need to install the python iota module:<br>
 
 ### 8. Install git:<br>
 "apt-get install git"<br>
+[Information about git](https://git-scm.com/book/de/v2)
 
 ### 9. Download and init project:<br>
 Go into the desired path were you want to put the server program in and download the LicensePlate2Tangle_Server Repository:<br>
