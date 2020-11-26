@@ -6,3 +6,4 @@ You need to install the HTTP streams Gateway and the Keepy software from the IOT
 You will find detailed installation instructions here:<br>
 [Link to Streams-http-gateway](https://github.com/iot2tangle/Streams-http-gateway) <br>
 [Link to Keepy](https://github.com/iot2tangle/Keepy)
+<br><br>
