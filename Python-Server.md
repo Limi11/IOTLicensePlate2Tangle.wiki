@@ -29,7 +29,7 @@ Start your virtual environment:<br>
 Go into your virtual env folder: <br>
 "cd <your_virtual_env_name>/bin" and enter:<br>
 "source activate"<br>
-Now you can leave the folder. In the terminal you will see that the environment is activatet.<br><br>
+Now you can leave the folder. In the terminal you will see that the environment is activated. In the terminal you will see "<your_virtual_env_name> $ ..." on the left side.<br><br>
 
 You need to install the python iota module:<br>
 "pip install pyota" <br>
