@@ -30,12 +30,14 @@ You will find further informations about a virtual environment here:<br>
 Now you have to clone the our Server repository:<br>
 [Link to LicensePlate2Tangle_Server repository](https://github.com/Limi11/LicensePlate2Tangle_Server)
 
+### 6. Start virtual environment:<br>
 Start your virtual environment:<br>
 Go into your virtual env folder: <br>
 "cd <your_virtual_env_name>/bin" and enter:<br>
 "source activate"<br>
 Now you can leave the folder. In the terminal you will see that the environment is activated. In the terminal you will see "<your_virtual_env_name> $ ..." on the left side.<br><br>
 
+### 7. Install IOTA module for python:<br>
 You need to install the python iota module:<br>
 "pip install pyota" <br>
 
