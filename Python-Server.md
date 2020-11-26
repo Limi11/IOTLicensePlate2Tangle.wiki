@@ -21,6 +21,8 @@ Go into your virtual env folder: <br>
 "source activate"<br>
 Now you can leave the folder. In the terminal you will see that the environment is activatet.<br><br>
 
+You need to install the python iota module:<br>
+"pip install pyota" <br>
 
 Go into the desired path were you want to put the server program in and download the LicensePlate2Tangle_Server Repository:<br>
 https://github.com/Limi11/LicensePlate2Tangle_Server <br><br>
@@ -41,7 +43,7 @@ Go into the folder and open the "init.txt" file: <br>
 -	Choose if you want to autostart Keepy & streams-HTTP-Gateway <br>
 -	Set your Device IDs & Location (you must use the LORA device SN number!) <br>
 
-Note: You can add as many ParkingMeters as you want. The Device IDs must also be set in the HTTP Gateway (they must be the same!). Lock into the installation instruction of the streams HTTP Gateway, there is also a init file. If you want to set Auto_Run_Gateway True, then you have to put the Keepy and the streams-HTTP gateway folders in the LicensePlate2Tangle_Server project folder   <br>
+Note: You can add as many ParkingMeters as you want. The Device IDs must also be set in the HTTP Gateway (they must be the same!). Lock into the installation instruction of the streams HTTP Gateway, there is also a init file. If you want to set Auto_Run_Gateway True, then you have to put the Keepy and the streams-HTTP gateway folders in the LicensePlate2Tangle_Server project folder.<br>
 
 If you have the script on running on a server you need to open the port you have choosed. If you want to try the Gateway on your computer you need to open the port on your rooter and use portforwarding. <br> 
 
