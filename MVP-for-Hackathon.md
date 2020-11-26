@@ -1,3 +1,4 @@
-For the IOT2Tangle Hackathon, we didn't have much time to create our MVP, as we started a week later. Our plan was to build the system as described below. Unfortunately we have not yet got an interface to work reliably. The return channel from the server to the parking sign no longer works and troubleshooting will still take some time. All other interfaces were tested successfully. Unfortunately, the server cannot tell the license plate that the parking lot is occupied. We are still working on it and will fix it, then there will be a video too.
+For the IOT2Tangle Hackathon, we didn't have much time to create our MVP because we started a week later. Our plan was to build the system as described below. Unfortunately we didn't get an interface to run reliably yet. The back channel from the server to the parking sign does not work anymore and troubleshooting will take some time. All other interfaces were tested successfully. Unfortunately the server cannot tell the license plate that the parking space is occupied. We are still working on it and will fix the error, then there will also be a video.
+
 
 ![](https://i.postimg.cc/FHZV1hvW/Big-Concept-2.png)
