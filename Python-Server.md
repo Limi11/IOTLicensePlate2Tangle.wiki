@@ -11,7 +11,7 @@ You will find detailed installation instructions here:<br>
 <br><br>
 It is possible that you have to install pip at first:<br>
 "sudo apt update"<br>
-"sudo apt install pip!<br>
+"sudo apt install pip"<br>
 More information about pip here:<br>
 [Install pip](https://realpython.com/what-is-pip/)
 
