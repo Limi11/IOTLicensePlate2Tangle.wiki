@@ -1,6 +1,6 @@
 ### 1. Data from license plate to server (LORA -> TTN -> HTTP)<br>
 { 
-   <br> "s": 0xFF,		// status<br>                      
+   <br> "s": 0xFF,		// status                     
     "t": 23.5,		// temperatur<br>
     "h": 70,		// humidity<br>
     "p": 1000		// pressure<br>
